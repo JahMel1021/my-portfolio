@@ -1,45 +1,57 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Home | My Portfolio</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A personal portfolio introducing me and sharing my projects.">
+  <title>Home | My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <p class="eyebrow">PERSONAL PORTFOLIO</p>
+      <h1>Welcome to My Portfolio</h1>
+      <p class="header-intro">This website introduces me and shows my work.</p>
+    </div>
+  </header>
 
-    <header>
-        <h1>Welcome to My Portfolio</h1>
-        <p>This website introduces me and shows my work.</p>
-    </header>
+  <nav class="site-nav" aria-label="Main navigation">
+    <ul>
+      <li><a href="index.html" aria-current="page">Home</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="about.html">About / Contact</a></li>
+    </ul>
+  </nav>
 
-    <nav>
-        <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="projects.html">Projects</a></li>
-            <li><a href="about.html">About / Contact</a></li>
-        </ul>
-    </nav>
+  <main id="main-content" class="content">
+    <section class="intro-panel" aria-labelledby="welcome-heading">
+      <p class="eyebrow">HELLO</p>
+      <h2 id="welcome-heading">Welcome</h2>
+      <p>This is my personal portfolio website. Explore the pages to learn about me and see the projects I am working on.</p>
+      <a class="button-link" href="projects.html">Explore my projects</a>
+    </section>
 
-    <main>
-        <section>
-            <h2>Welcome</h2>
-            <p>This is my personal portfolio website.</p>
-        </section>
+    <section class="section-block" aria-labelledby="find-heading">
+      <h2 id="find-heading">What You Will Find Here</h2>
+      <div class="info-grid">
+        <article class="info-card">
+          <h3>My Projects</h3>
+          <p>You will find examples of my work and projects.</p>
+          <a href="projects.html">View projects</a>
+        </article>
+        <article class="info-card">
+          <h3>About Me</h3>
+          <p>You will learn more about me, my goals, and how to contact me.</p>
+          <a href="about.html">About / Contact</a>
+        </article>
+      </div>
+    </section>
+  </main>
 
-        <section>
-            <h2>What You Will Find Here</h2>
-            <h3>My Projects</h3>
-            <p>You will find examples of my work and projects.</p>
-
-            <h3>About Me</h3>
-            <p>You will learn more about me and how to contact me.</p>
-        </section>
-    </main>
-
-    <footer>
-        <p>My Portfolio Website</p>
-    </footer>
-
+  <footer class="site-footer">
+    <p>My Portfolio Website</p>
+  </footer>
 </body>
 </html>
