@@ -44,7 +44,7 @@ The same color palette is used across all three pages. The following palette com
 | Body text `#263445` on page background `#f4f7fb` | 11.78:1 |
 | Body text `#263445` on white `#ffffff` | 12.65:1 |
 | Navy `#1e3a5f` on soft blue `#e5efff` | 9.93:1 |
-
+All listed color combinations were verified using the WebAIM Contrast Checker on November 22, 2026, and passed WCAG AA for normal text.
 All listed color combinations exceed the WCAG AA contrast ratio for normal text. These are palette calculations; WAVE's zero contrast-error results were separately confirmed on all three published pages. The assignment also asks that the combinations be checked with the WebAIM Contrast Checker.
 
 ## Visual design and Gestalt principles
