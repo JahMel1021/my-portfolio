@@ -61,4 +61,16 @@
     success.hidden = false;
     success.focus();
   });
+ const goalsButton = document.querySelector('#toggle-goals');
+const goalsSection = document.querySelector('#goals-section');
+
+if (goalsButton && goalsSection) {
+    goalsButton.addEventListener('click', function () {
+        const isHidden = goalsSection.hidden;
+
+        goalsSection.hidden = !isHidden;
+        goalsButton.textContent = isHidden ? 'Hide My Goals' : 'Show My Goals';
+        goalsButton.setAttribute('aria-expanded', String(isHidden));
+    });
+} 
 }());
